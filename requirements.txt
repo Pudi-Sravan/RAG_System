@@ -1,0 +1,9 @@
+faiss-cpu
+sentence-transformers
+pypdf
+openai
+python-dotenv
+fastapi
+uvicorn
+tiktoken
+pypdf
